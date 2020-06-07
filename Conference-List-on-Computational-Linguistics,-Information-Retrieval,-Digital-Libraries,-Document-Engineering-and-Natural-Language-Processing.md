@@ -1,0 +1,64 @@
+# Major Conferences
+|Conference|Abstract (short)|Submission (short)|Abstract (full)|Submission (full)|Notification|Held on|Held in|
+|-|-|-|-|-|-|-|-|
+|[ACL 2021]()|||||||Asia-Pacific|
+|[NAACL-HLT 2021]()|||||||Mexico City, Mexico|
+|[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep||19-23 Apr|Kiev, Ukraine|
+|[COLING 2020](https://coling2020.org/)||1 Jul||1 Jul|1 Oct|8-13 Dec|Barcelona, Spain|
+|[EMNLP 2021]()||||||||
+|[CoNLL 2020](https://www.conll.org/)||17 Jul||17 Jul|18 Sep|19-20 Nov|Online|
+|[starSEM 2020](https://sites.google.com/view/starsem2020/)||||||12-13 Dec|Barcelona, Spain|
+|[CICLing 2020]|||||||India|
+|[PACLIC 34](https://vlsp.org.vn/paclic2020/)||27 Jun||27 Jun|30 Jul|24-26 Oct|Hanoi, Vietnam|
+|[PACLING]()||||||||
+|[RANLP]()||||||||
+|[IJCNLP 2020]()|-|-|-|-|-|-|-|
+|[AACL 2020]()||26 Jun||26 Jun|11 Sep|4-7 Dec|Suzhou, China|
+|[SIGIR 2021](https://sigir.org/sigir2021/)|||||||Montréal, Canada|
+|[ECIR 2021](https://www.ecir2021.eu/)||15 Oct||1 Oct||28 Mar-1 Apr|Lucca, Italy|
+|[SPIRE 2021]()||||||||
+|[ICMR 2021](http://www.acmicmr.org/)|||||||Taipei, Taiwan|
+|[JCDL 2021]()||||||||
+|[ICADL 2020](https://icadl.net/icadl2020/)||1 Jul||1 Jul|20 Aug|30 Nov-1 Dec|Online|
+|[TPDL 2021]()||||||||
+|[ICDAR 2021](https://icdar2021.org/)||8 Feb||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
+|[DocEng'21]()||||||||
+|[DAS 2021]()||||||||
+|[INLG 2020](https://www.inlg2020.org/)||15 Aug||15 Aug|15 Sep|15-18 Dec|Dublin, Ireland|
+|[SIGDIAL 2021]()||||||||
+|[SemEval-2021](https://semeval.github.io/SemEval2021/)||23 Feb||23 Feb|29 Mar|Summer||
+|[ESWC 2021](https://2020.eswc-conferences.org/thank-you-for-joining-eswc-2020/)||||||6-10 Jun|Iraklion, Greece|
+|[ISWC 2021]()||||||||
+|[CIKM 2021]()|||||||Australia|
+|[KDD 2021](https://sis.smu.edu.sg/kdd2021)||||||14-19 Aug|Singapore, Singapore|
+|[SIGMOD 2021]()||||||||
+|[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
+|[ICDM 2021]()||||||||
+|[WWW 2021](http://www2021.thewebconf.org/)||||||19-23 Apr|Ljubljana, Slovenia|
+|[WSDM 2021](http://www.wsdm-conference.org/2021/)||16 Aug||16 Aug|16 Oct|8-12 Mar|Jerusalem, Israel|
+|[IJCAI 2021](https://www.ijcai.org/future_conferences)|||||||Montréal, Canada|
+|[AAAI-21](https://aaai.org/Conferences/AAAI-21/)||||||2-9 Feb|Vancouver, Canada|
+|[UAI 2021]()||||||||
+|[ECAI 2021]()||||||||
+|[ICML 2021](https://icml.cc/Conferences/2021)|||||||Seoul, Korea|
+|[ICLR 2021]()||||||||
+|[NeurIPS 2021]()||||||||
+|[LREC 2022]()||||||||
+
+# Workshops
+
+## Domain-specific NLP
+|Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
+|-|-|-|-|-|-|-|-|
+|||||||||
+
+## Applications
+|Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
+|-|-|-|-|-|-|-|-|
+|||||||||
+
+
+## Social Perspectives
+|Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
+|-|-|-|-|-|-|-|-|
+|||||||||
