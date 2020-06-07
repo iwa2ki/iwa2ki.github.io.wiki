@@ -12,14 +12,15 @@
 |[ECIR 2021](https://www.ecir2021.eu/)||15 Oct||1 Oct||28 Mar-1 Apr|Lucca, Italy|
 |[ICDAR 2021](https://icdar2021.org/)||8 Feb||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
 |[SemEval-2021](https://semeval.github.io/SemEval2021/)||23 Feb||23 Feb|29 Mar|Summer||
+|[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
 |[starSEM 2020](https://sites.google.com/view/starsem2020/)||||||12-13 Dec|Barcelona, Spain|
+|[AAAI-21](https://aaai.org/Conferences/AAAI-21/)||||||2-9 Feb|Vancouver, Canada|
 |[CICLing 2020]()|||||||India|
-|[ACL 2021]()|||||||Asia-Pacific|
 |[NAACL-HLT 2021]()|||||||Mexico City, Mexico|
+|[ACL 2021]()|||||||Asia-Pacific|
 |[EMNLP 2021]()||||||||
 |[PACLING]()||||||||
 |[RANLP]()||||||||
-|[IJCNLP 2020]()|-|-|-|-|-|-|-|
 |[SIGIR 2021](https://sigir.org/sigir2021/)|||||||Montréal, Canada|
 |[SPIRE 2021]()||||||||
 |[ICMR 2021](http://www.acmicmr.org/)|||||||Taipei, Taiwan|
@@ -33,16 +34,21 @@
 |[CIKM 2021]()|||||||Australia|
 |[KDD 2021](https://sis.smu.edu.sg/kdd2021)||||||14-19 Aug|Singapore, Singapore|
 |[SIGMOD 2021]()||||||||
-|[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
 |[ICDM 2021]()||||||||
 |[WWW 2021](http://www2021.thewebconf.org/)||||||19-23 Apr|Ljubljana, Slovenia|
 |[IJCAI 2021](https://www.ijcai.org/future_conferences)|||||||Montréal, Canada|
-|[AAAI-21](https://aaai.org/Conferences/AAAI-21/)||||||2-9 Feb|Vancouver, Canada|
 |[UAI 2021]()||||||||
 |[ECAI 2021]()||||||||
 |[ICML 2021](https://icml.cc/Conferences/2021)|||||||Seoul, Korea|
 |[ICLR 2021]()||||||||
 |[NeurIPS 2021]()||||||||
+|[ECML PKDD 2021]()||||||||
+|[PAKDD 2021](https://pakdd.org/conferences/)|||||||Delhi, India|
+|[NLDB 2021]||||||||
+|[AIED 2021]||||||||
+|[LAK 2021]||||||||
+|[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)|||||||25-17 Mar|Alexandria, USA|
+|[IJCNLP 2022]()|-|-|-|-|-|-|-|
 |[LREC 2022]()||||||||
 
 # Workshops
