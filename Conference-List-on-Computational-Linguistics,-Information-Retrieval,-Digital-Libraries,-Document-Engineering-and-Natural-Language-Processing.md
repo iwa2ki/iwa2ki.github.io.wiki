@@ -44,9 +44,9 @@
 |[NeurIPS 2021]()||||||||
 |[ECML PKDD 2021]()||||||||
 |[PAKDD 2021](https://pakdd.org/conferences/)|||||||Delhi, India|
-|[NLDB 2021]||||||||
-|[AIED 2021]||||||||
-|[LAK 2021]||||||||
+|[NLDB 2021]()||||||||
+|[AIED 2021]()||||||||
+|[LAK 2021]()||||||||
 |[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)|||||||25-17 Mar|Alexandria, USA|
 |[IJCNLP 2022]()|-|-|-|-|-|-|-|
 |[LREC 2022]()||||||||
