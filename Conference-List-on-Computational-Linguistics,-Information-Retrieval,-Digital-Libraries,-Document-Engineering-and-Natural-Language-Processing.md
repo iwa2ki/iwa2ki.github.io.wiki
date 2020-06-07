@@ -13,7 +13,7 @@
 |[ICDAR 2021](https://icdar2021.org/)||8 Feb||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
 |[SemEval-2021](https://semeval.github.io/SemEval2021/)||23 Feb||23 Feb|29 Mar|Summer||
 |[starSEM 2020](https://sites.google.com/view/starsem2020/)||||||12-13 Dec|Barcelona, Spain|
-|[CICLing 2020]|||||||India|
+|[CICLing 2020]()|||||||India|
 |[ACL 2021]()|||||||Asia-Pacific|
 |[NAACL-HLT 2021]()|||||||Mexico City, Mexico|
 |[EMNLP 2021]()||||||||
@@ -57,6 +57,10 @@
 |-|-|-|-|-|-|-|-|
 |||||||||
 
+## Area-focused NLP
+|Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
+|-|-|-|-|-|-|-|-|
+|||||||||
 
 ## Social Perspectives
 |Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
