@@ -56,17 +56,22 @@
 ## Domain-specific NLP
 |Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
 |-|-|-|-|-|-|-|-|
-|||||||||
+|[Scholarly Papers (SDP)](https://ornlcda.github.io/SDProc/)|EMNLP 2020|15 Aug|15 Aug|15 Aug|29 Sep|19 Nov|Online|
+|[Scholarly Papers (WOSP)](https://wosp.core.ac.uk/jcdl2020/index.html)|JCDL 2020|5 Jul|5 Jul|5 Jul|26 Jul|1-5 Aug|Onlie|
+
 
 ## Applications
 |Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
 |-|-|-|-|-|-|-|-|
-|||||||||
+|[Educational Applications (BEA)](https://sig-edu.org/bea/current)||||||||
+|[Educational Applications (NLPTEA)](http://www.nlptea.org/)|AACL 2020||||||Suzhou|
+
+
 
 ## Area-focused NLP
 |Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
 |-|-|-|-|-|-|-|-|
-|||||||||
+|[Multi-word Expressions](http://multiword.sourceforge.net/PHITE.php?sitesig=CONF&page=CONF_02_MWE-LEX_2020___lb__COLING__rb__)|COLING 2020|2 Sep|2 Sep|2 Sep|16 Oct|13 Dec|Barcelona|
 
 ## Social Perspectives
 |Series|Co-located with|Shared Task|Submission (short)|Submission (full)|Notification|Held on|Held in|
