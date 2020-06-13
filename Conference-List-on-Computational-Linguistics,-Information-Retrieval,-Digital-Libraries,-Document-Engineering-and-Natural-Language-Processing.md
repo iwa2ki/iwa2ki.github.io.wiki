@@ -9,12 +9,12 @@
 |[starSEM 2020](https://sites.google.com/view/starsem2020/)||20 Jul||20 Jul|21 Sep|12-13 Dec|Barcelona, Spain|
 |[INLG 2020](https://www.inlg2020.org/)||15 Aug||15 Aug|15 Sep|15-18 Dec|Dublin, Ireland|
 |[WSDM 2021](http://www.wsdm-conference.org/2021/)||||16 Aug|16 Oct|8-12 Mar|Jerusalem, Israel|
+|[AAAI-21](https://aaai.org/Conferences/AAAI-21/)|||1 Sep|9 Sep|1 Dec|2-9 Feb|Vancouver, Canada|
 |[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep||19-23 Apr|Kiev, Ukraine|
 |[ECIR 2021](https://www.ecir2021.eu/)||15 Oct||1 Oct||28 Mar-1 Apr|Lucca, Italy|
 |[ICDAR 2021](https://icdar2021.org/)||||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
 |[SemEval-2021](https://semeval.github.io/SemEval2021/)||||23 Feb|29 Mar|Summer||
 |[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
-|[AAAI-21](https://aaai.org/Conferences/AAAI-21/)||||||2-9 Feb|Vancouver, Canada|
 |[CICLing 2020]()|||||||India|
 |[NAACL-HLT 2021]()|||||||Mexico City, Mexico|
 |[ACL 2021](https://www.aclweb.org/adminwiki/index.php?title=2020Q1_Reports:_ACL_2021)||||||1-6 Aug|Bangkok, Thailand|
