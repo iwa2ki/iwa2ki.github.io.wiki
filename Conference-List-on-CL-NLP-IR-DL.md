@@ -2,9 +2,6 @@
 ## Major Conferences
 |Conference|Abstract (short)|Submission (short)|Abstract (full)|Submission (full)|Notification|Held on|Held in|
 |-|-|-|-|-|-|-|-|
-|[AACL 2020](http://aacl2020.org/)||26 Jun||26 Jun|11 Sep|4-7 Dec|Suzhou, China|
-|[PACLIC 34](https://vlsp.org.vn/paclic2020/)||||27 Jun|30 Jul|24-26 Oct|Hanoi, Vietnam|
-|[COLING 2020](https://coling2020.org/)||1 Jul||1 Jul|1 Oct|8-13 Dec|Barcelona, Spain|
 |[ICADL 2020](https://icadl.net/icadl2020/)||10 Jul||10 Jul|20 Aug|30 Nov-1 Dec|Online|
 |[CoNLL 2020](https://www.conll.org/)||||17 Jul|18 Sep|19-20 Nov|Online|
 |[starSEM 2020](https://sites.google.com/view/starsem2020/)||20 Jul||20 Jul|21 Sep|12-13 Dec|Barcelona, Spain|
@@ -19,39 +16,41 @@
 |[CICLing 2020]()|||||||India|
 |[NAACL-HLT 2021]()|||||||Mexico City, Mexico|
 |[ACL 2021](https://2021.aclweb.org/)||||||1-6 Aug|Bangkok, Thailand|
+|[SIGIR 2021](https://sigir.org/sigir2021/)|||||||Montréal, Canada|
+|[ICMR 2021](http://www.acmicmr.org/)|||||||Taipei, Taiwan|
+|[ESWC 2021](https://2020.eswc-conferences.org/thank-you-for-joining-eswc-2020/)||||||6-10 Jun|Iraklion, Greece|
+|[KDD 2021](https://sis.smu.edu.sg/kdd2021)||||||14-19 Aug|Singapore, Singapore|
+|[SIGMOD 2021](http://2021.sigmod.org/)||||22 Sep|30 Nov, 10 Mar|20-25 Jun|Xi'An, China|
+|[WWW 2021](http://www2021.thewebconf.org/)||||||19-23 Apr|Ljubljana, Slovenia|
+|[IJCAI 2021](https://www.ijcai.org/future_conferences)|||||||Montréal, Canada|
+|[ICML 2021](https://icml.cc/Conferences/2021)|||||||Seoul, Korea|
+|[ICLR 2021](https://iclr.cc/)||||||4-8 May|Vienna, Austria|
+|[PAKDD 2021](https://pakdd.org/conferences/)|||||||Delhi, India|
+|[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)|||||||25-17 Mar|Alexandria, USA|
+|[CIKM 2021]()|||||||Australia|
 |[EMNLP 2021]()||||||||
 |[PACLING]()||||||||
+|[PACLIC 35]()||||||||
 |[RANLP]()||||||||
-|[SIGIR 2021](https://sigir.org/sigir2021/)|||||||Montréal, Canada|
 |[SPIRE 2021]()||||||||
-|[ICMR 2021](http://www.acmicmr.org/)|||||||Taipei, Taiwan|
 |[JCDL 2021]()||||||||
 |[TPDL 2021]()||||||||
 |[DocEng'21]()||||||||
 |[DAS 2021]()||||||||
 |[SIGDIAL 2021]()||||||||
-|[ESWC 2021](https://2020.eswc-conferences.org/thank-you-for-joining-eswc-2020/)||||||6-10 Jun|Iraklion, Greece|
 |[ISWC 2021]()||||||||
-|[CIKM 2021]()|||||||Australia|
-|[KDD 2021](https://sis.smu.edu.sg/kdd2021)||||||14-19 Aug|Singapore, Singapore|
-|[SIGMOD 2021]()||||||||
 |[ICDM 2021]()||||||||
-|[WWW 2021](http://www2021.thewebconf.org/)||||||19-23 Apr|Ljubljana, Slovenia|
-|[IJCAI 2021](https://www.ijcai.org/future_conferences)|||||||Montréal, Canada|
 |[UAI 2021]()||||||||
 |[ECAI 2021]()||||||||
-|[ICML 2021](https://icml.cc/Conferences/2021)|||||||Seoul, Korea|
-|[ICLR 2021]()||||||||
 |[RecSys 2021]()||||||||
 |[NeurIPS 2021]()||||||||
 |[ECML PKDD 2021]()||||||||
-|[PAKDD 2021](https://pakdd.org/conferences/)|||||||Delhi, India|
 |[NLDB 2021]()||||||||
 |[AIED 2021]()||||||||
 |[LAK 2021]()||||||||
-|[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)|||||||25-17 Mar|Alexandria, USA|
-|[IJCNLP 2022]()|-|-|-|-|-|-|-|
+|[IJCNLP 2022]()||||||||
 |[LREC 2022]()||||||16-24 Jun|Marseille, France|
+|[COLING 2022]()||||||||
 
 ## Workshops
 
