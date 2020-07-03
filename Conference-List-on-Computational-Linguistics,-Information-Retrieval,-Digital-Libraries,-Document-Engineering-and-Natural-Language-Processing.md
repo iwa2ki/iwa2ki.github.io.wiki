@@ -3,8 +3,8 @@
 |-|-|-|-|-|-|-|-|
 |[AACL 2020](http://aacl2020.org/)||26 Jun||26 Jun|11 Sep|4-7 Dec|Suzhou, China|
 |[PACLIC 34](https://vlsp.org.vn/paclic2020/)||||27 Jun|30 Jul|24-26 Oct|Hanoi, Vietnam|
-|[ICADL 2020](https://icadl.net/icadl2020/)||1 Jul||1 Jul|20 Aug|30 Nov-1 Dec|Online|
 |[COLING 2020](https://coling2020.org/)||1 Jul||1 Jul|1 Oct|8-13 Dec|Barcelona, Spain|
+|[ICADL 2020](https://icadl.net/icadl2020/)||10 Jul||10 Jul|20 Aug|30 Nov-1 Dec|Online|
 |[CoNLL 2020](https://www.conll.org/)||||17 Jul|18 Sep|19-20 Nov|Online|
 |[starSEM 2020](https://sites.google.com/view/starsem2020/)||20 Jul||20 Jul|21 Sep|12-13 Dec|Barcelona, Spain|
 |[INLG 2020](https://www.inlg2020.org/)||15 Aug||15 Aug|15 Sep|15-18 Dec|Dublin, Ireland|
@@ -49,7 +49,7 @@
 |[LAK 2021]()||||||||
 |[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)|||||||25-17 Mar|Alexandria, USA|
 |[IJCNLP 2022]()|-|-|-|-|-|-|-|
-|[LREC 2022]()||||||||
+|[LREC 2022]()||||||16-24 Jun|Marseille, France|
 
 # Workshops
 
