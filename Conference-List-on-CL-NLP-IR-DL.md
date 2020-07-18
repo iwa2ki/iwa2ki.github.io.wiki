@@ -7,7 +7,7 @@
 |[INLG 2020](https://www.inlg2020.org/)||15 Aug||15 Aug|15 Sep|15-18 Dec|Dublin, Ireland|
 |[WSDM 2021](http://www.wsdm-conference.org/2021/)||||16 Aug|16 Oct|8-12 Mar|Jerusalem, Israel|
 |[AAAI-21](https://aaai.org/Conferences/AAAI-21/)|||1 Sep|9 Sep|1 Dec|2-9 Feb|Vancouver, Canada|
-|[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep||19-23 Apr|Kiev, Ukraine|
+|[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep|11 Dec|19-23 Apr|Kiev, Ukraine|
 |[ECIR 2021](https://www.ecir2021.eu/)||15 Oct||1 Oct|1 Dec|28 Mar-1 Apr|Lucca, Italy|
 |[ICDAR 2021](https://icdar2021.org/)||||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
 |[SemEval-2021](https://semeval.github.io/SemEval2021/)||||23 Feb|29 Mar|Summer||
