@@ -2,9 +2,7 @@
 ## Major Conferences
 |Conference|Abstract (short)|Submission (short)|Abstract (full)|Submission (full)|Notification|Held on|Held in|
 |-|-|-|-|-|-|-|-|
-|[CoNLL 2020](https://www.conll.org/)||||17 Jul|18 Sep|19-20 Nov|Online|
-|[starSEM 2020](https://sites.google.com/view/starsem2020/)||20 Jul||20 Jul|21 Sep|12-13 Dec|Barcelona, Spain|
-|[INLG 2020](https://www.inlg2020.org/)||15 Aug||15 Aug|15 Sep|15-18 Dec|Dublin, Ireland|
+|[INLG 2020](https://www.inlg2020.org/)||30 Aug||30 Aug|30 Sep|15-18 Dec|Dublin, Ireland|
 |[WSDM 2021](http://www.wsdm-conference.org/2021/)||||16 Aug|16 Oct|8-12 Mar|Jerusalem, Israel|
 |[AAAI-21](https://aaai.org/Conferences/AAAI-21/)|||1 Sep|9 Sep|1 Dec|2-9 Feb|Vancouver, Canada|
 |[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep|11 Dec|19-23 Apr|Kiev, Ukraine|
@@ -48,6 +46,8 @@
 |[NLDB 2021]()||||||||
 |[AIED 2021]()||||||||
 |[LAK 2021]()||||||||
+|[CoNLL 2021]()||||||||
+|[starSEM 2021]()||||||||
 |[IJCNLP 2022]()||||||||
 |[LREC 2022]()||||||16-24 Jun|Marseille, France|
 |[COLING 2022]()||||||||
