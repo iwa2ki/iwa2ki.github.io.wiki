@@ -4,23 +4,24 @@
 |-|-|-|-|-|-|-|-|
 |[CICLing 2020]()|||||||India|
 |[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep|11 Dec|19-23 Apr|Kiev, Ukraine|
+|[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)||||21 Sep|Dec|25-27 Mar|Alexandria, USA|
 |[ECIR 2021](https://www.ecir2021.eu/)||15 Oct||1 Oct|1 Dec|28 Mar-1 Apr|Lucca, Italy|
 |[SemEval-2021](https://semeval.github.io/SemEval2021/)||||23 Feb|29 Mar|Summer||
 |[WWW 2021](http://www2021.thewebconf.org/)|||12 Oct|19 Oct|15 Jan|19-23 Apr|Ljubljana, Slovenia|
 |[NAACL-HLT 2021](https://2021.naacl.org/)||23 Nov||23 Nov|10 Mar|6-11 Jun|Mexico City, Mexico|
 |[ICDAR 2021](https://icdar2021.org/)||||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
-|[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
-|[ACL 2021](https://2021.aclweb.org/)||||||1-6 Aug|Bangkok, Thailand|
+|[IJCAI 2021](https://ijcai-21.org/)|||12 Jan|18 Jan|25 Apr|21-26 Aug|Montréal, Canada|
 |[SIGIR 2021](https://sigir.org/sigir2021/)|||2 Feb|9 Feb|19 Apr||Montréal, Canada|
+|[ICLR 2021](https://iclr.cc/)|||18 Sep|2 Oct|12 Jan|4-8 May|Vienna, Austria|
 |[SIGMOD 2021](http://2021.sigmod.org/)||||22 Sep|30 Nov, 10 Mar|20-25 Jun|Xi'An, China|
+|---|---|---|---|---|---|---|---|
 |[ICMR 2021](http://www.acmicmr.org/)||||||7-10 Jun|Taipei, Taiwan|
 |[ESWC 2021](https://2020.eswc-conferences.org/thank-you-for-joining-eswc-2020/)||||||6-10 Jun|Iraklion, Greece|
 |[KDD 2021](https://www.kdd.org/kdd2021/)||||||14-18 Aug|Singapore, Singapore|
-|[IJCAI 2021](https://ijcai-21.org/)|||12 Jan|18 Jan|25 Apr|21-26 Aug|Montréal, Canada|
 |[ICML 2021](https://icml.cc/Conferences/2021)||||||18-24 Jul|Vienna, Austria|
-|[ICLR 2021](https://iclr.cc/)|||18 Sep|2 Oct|12 Jan|4-8 May|Vienna, Austria|
 |[PAKDD 2021](https://pakdd.org/conferences/)|||||||Delhi, India|
-|[SDM 2021](https://www.siam.org/conferences/cm/conference/sdm21)|||||||25-17 Mar|Alexandria, USA|
+|[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
+|[ACL 2021](https://2021.aclweb.org/)||||||1-6 Aug|Bangkok, Thailand|
 |[CIKM 2021]()|||||||Australia|
 |[EMNLP 2021]()||||||||
 |[PACLING]()||||||||
@@ -39,7 +40,7 @@
 |[ECAI 2021]()||||||||
 |[RecSys 2021]()||||||||
 |[NeurIPS 2021]()||||||||
-|[ECML PKDD 2021]()||||||||
+|[ECML PKDD 2021](https://2021.ecmlpkdd.org/)||||||13-17 Sep|Bilbao, Spain|
 |[NLDB 2021]()||||||||
 |[AIED 2021]()||||||||
 |[LAK 2021]()||||||||
