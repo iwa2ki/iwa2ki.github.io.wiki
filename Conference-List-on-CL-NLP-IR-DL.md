@@ -2,16 +2,13 @@
 ## Major Conferences
 |Conference|Abstract (short)|Submission (short)|Abstract (full)|Submission (full)|Notification|Held on|Held in|
 |-|-|-|-|-|-|-|-|
-|[INLG 2020](https://www.inlg2020.org/)||30 Aug||30 Aug|30 Sep|15-18 Dec|Dublin, Ireland|
-|[WSDM 2021](http://www.wsdm-conference.org/2021/)||||16 Aug|16 Oct|8-12 Mar|Jerusalem, Israel|
-|[AAAI-21](https://aaai.org/Conferences/AAAI-21/)|||1 Sep|9 Sep|1 Dec|2-9 Feb|Vancouver, Canada|
+|[CICLing 2020]()|||||||India|
 |[EACL 2021](https://2021.eacl.org/)||20 Sep||20 Sep|11 Dec|19-23 Apr|Kiev, Ukraine|
 |[ECIR 2021](https://www.ecir2021.eu/)||15 Oct||1 Oct|1 Dec|28 Mar-1 Apr|Lucca, Italy|
 |[ICDAR 2021](https://icdar2021.org/)||||8 Feb|26 Apr|5-10 Sep|Lausanne, Switzerland|
 |[SemEval-2021](https://semeval.github.io/SemEval2021/)||||23 Feb|29 Mar|Summer||
+|[NAACL-HLT 2021](https://2021.naacl.org/)||23 Nov||23 Nov|10 Mar|6-11 Jun|Mexico City, Mexico|
 |[VLDB 2021](https://vldb.org/2021/)|-|-|-|-|-|16-20 Aug|Copenhagen, Denmark|
-|[CICLing 2020]()|||||||India|
-|[NAACL-HLT 2021]()|||||||Mexico City, Mexico|
 |[ACL 2021](https://2021.aclweb.org/)||||||1-6 Aug|Bangkok, Thailand|
 |[SIGIR 2021](https://sigir.org/sigir2021/)|||||||Montréal, Canada|
 |[ICMR 2021](http://www.acmicmr.org/)|||||||Taipei, Taiwan|
@@ -51,6 +48,9 @@
 |[IJCNLP 2022]()||||||||
 |[LREC 2022]()||||||16-24 Jun|Marseille, France|
 |[COLING 2022]()||||||||
+|[INLG 2021]()||||||||
+|[WSDM 2022]()||||||||
+|[AAAI-22]()||||||||
 
 ## Workshops
 
